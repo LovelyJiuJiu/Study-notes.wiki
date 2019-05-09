@@ -1,4 +1,6 @@
-`public class BluePrint
+```java
+public class BluePrint
 {
    public static string BluePrintCreatorName;
-}`
+}
+```
