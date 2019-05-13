@@ -1,0 +1,1 @@
+[Java Annotations tutorial with examples](https://beginnersbook.com/2014/09/java-annotations/)
