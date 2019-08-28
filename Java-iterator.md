@@ -1,0 +1,1 @@
+当使用 iterator 时，连续调用 remove 方法会出现IllegalStateException 异常。
